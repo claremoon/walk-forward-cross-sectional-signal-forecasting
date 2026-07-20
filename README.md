@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Competition 5: Walk-Forward Cross-Sectional Signal Forecasting
 
 See [COMPETITION.md](COMPETITION.md) for full rules, prizes, and submission format.
@@ -104,3 +105,6 @@ All logic must live inside the class — no helper functions outside it.
 =======
 # walk-forward-cross-sectional-signal-forecasting
 >>>>>>> origin/main
+=======
+# walk-forward-cross-sectional-signal-forecasting
+>>>>>>> 21664620b10b484ada482035fff4f55ac42eae26
